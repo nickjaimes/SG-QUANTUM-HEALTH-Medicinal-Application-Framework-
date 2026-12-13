@@ -49,3 +49,23 @@ diagnosis_data = {
 
 treatment_plan = await medicinal_app.create_personalized_treatment(patient_data, diagnosis_data)
 print(f"Treatment Plan: {treatment_plan.plan_id}")
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `BIRDS EYE VIEW`
+2. `CLINICAL APPLICATION SCENARIO /`
+   - `Chronic Disease Management`
+   - `Emergency Diagnosis`
+   - `Prevented Health Core`
+3. `CORE MEDICAL DIAGNOSTIC FILES/`
+   - `1. Main Package Initialization`
+   - `2. Quantum Medical Diagnostic  Core`
+   - `Elemental Health Diagnostic Modules`
+   - `Health Intelligence Engine`
+   - `Medical Resonance Tuner`
+4. `MEDICAL TESTING`
+5. `SAFEWAY GUARDIAN`
+6. `INSTALLATION`
+7. `REPOSITORY STRUCTURE`
